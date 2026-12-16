@@ -1,0 +1,13 @@
+name: udacity
+
+services:
+  beginner-python-certification-prep:
+    image: ghcr.io/robertishimurasousa/dev-python-data-science:latest
+    pull_policy: always
+    container_name: dev-udacity-beginner-python-certification-prep
+    user: vscode
+    init: true
+    command: sleep infinity
+    network_mode: bridge
+    volumes:
+      - ../:/workspaces/udacity-beginner-python-certification-prep

@@ -1,0 +1,12 @@
+{
+  "name": "Udacity • Beginner Python PCEP Certification Prep",
+  "dockerComposeFile": "compose.yaml",
+  "service": "beginner-python-certification-prep",
+  "runServices": [
+    "beginner-python-certification-prep"
+  ],
+  "shutdownAction": "none",
+  "workspaceFolder": "/workspaces/udacity-beginner-python-certification-prep",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "waitFor": "postCreateCommand"
+}
